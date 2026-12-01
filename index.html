@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SkillUp: aprende tecnología mediante retos interactivos.">
+  <title>SkillUp | Aprende creando</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#inicio" aria-label="SkillUp inicio">
+        <span class="brand-mark">S<span>+</span></span>
+        <span>skill<span class="brand-light">up</span></span>
+      </a>
+      <div class="side-label">MENÚ PRINCIPAL</div>
+      <nav class="nav-menu" aria-label="Navegación principal">
+        <a class="nav-link active" href="#inicio" data-view="inicio"><span class="nav-icon">⌂</span> Inicio</a>
+        <a class="nav-link" href="#rutas" data-view="rutas"><span class="nav-icon">▤</span> Rutas de aprendizaje</a>
+        <a class="nav-link" href="#retos" data-view="retos"><span class="nav-icon">⚡</span> Retos</a>
+        <a class="nav-link" href="#proyectos" data-view="proyectos"><span class="nav-icon">◇</span> Mis proyectos</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="side-promo">
+          <div class="promo-orb">✦</div>
+          <strong>Tu próxima idea<br>puede cambiarlo todo.</strong>
+          <p>Aprende algo nuevo hoy.</p>
+          <a href="#rutas" data-view="rutas">Explorar rutas <span>↗</span></a>
+        </div>
+        <div class="profile-mini">
+          <div class="avatar">JM</div>
+          <div><strong>Joven creativo</strong><small>Explorador digital</small></div>
+          <button class="more-btn" aria-label="Más opciones">•••</button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+        <div class="breadcrumb"><span>SkillUp</span><b>/</b><strong id="pageTitle">Inicio</strong></div>
+        <div class="top-actions">
+          <div class="streak"><span>♨</span> <strong id="streakCount">1</strong> <small>días</small></div>
+          <div class="top-avatar">JM</div>
+        </div>
+      </header>
+
+      <section class="view active" id="view-inicio">
+        <div class="welcome-row">
+          <div>
+            <p class="eyebrow">LUNES DE NUEVAS IDEAS <span class="tiny-star">✦</span></p>
+            <h1>¡Hola, creador! <span class="wave">✌</span></h1>
+            <p class="subheading">Cada pequeño reto te acerca a algo increíble.</p>
+          </div>
+          <div class="welcome-art" aria-hidden="true">
+            <div class="art-ring ring-one"></div><div class="art-ring ring-two"></div>
+            <div class="art-spark">✦</div><div class="art-cube">S<span>+</span></div>
+            <div class="art-dot dot-one"></div><div class="art-dot dot-two"></div>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card stat-purple">
+            <div class="stat-top"><span class="stat-icon">✦</span><span class="stat-trend">+12% esta semana</span></div>
+            <p>XP acumulados</p><strong id="xpTotal">120 <small>XP</small></strong>
+            <div class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-icon icon-orange">⚡</span><span class="stat-note">¡Sigue así!</span></div>
+            <p>Retos completados</p><strong id="completedTotal">3 <small>/ 12</small></strong>
+            <div class="progress-line"><span id="challengeProgress"></span></div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-icon icon-green">⌁</span><span class="stat-note">Nivel actual</span></div>
+            <p>Tu nivel</p><strong id="levelTotal">2 <small>Explorador</small></strong>
+            <div class="level-track"><span></span><span></span><span></span><span></span><span></span></div>
+          </article>
+        </div>
+
+        <div class="section-heading">
+          <div><p class="eyebrow">SIGUE APRENDIENDO</p><h2>Continúa tu aventura</h2></div>
+          <a class="text-link" href="#rutas" data-view="rutas">Ver todas las rutas <span>→</span></a>
+        </div>
+
+        <div class="course-grid">
+          <article class="course-card course-html">
+            <div class="course-top"><span class="course-badge">RUTA 01</span><span class="course-symbol">&lt;/&gt;</span></div>
+            <h3>Fundamentos<br>de la web</h3>
+            <p>Construye tu primera página con HTML y CSS.</p>
+            <div class="course-meta"><span>◷ 4 módulos</span><span>● Principiante</span></div>
+            <div class="course-bottom"><div class="course-progress"><span style="width:35%"></span></div><strong>35%</strong></div>
+            <button class="course-button" data-course="html">Continuar ruta <span>↗</span></button>
+          </article>
+          <article class="course-card course-js">
+            <div class="course-top"><span class="course-badge">RUTA 02</span><span class="course-symbol">JS</span></div>
+            <h3>JavaScript<br>en acción</h3>
+            <p>Dale vida a tus páginas con interactividad.</p>
+            <div class="course-meta"><span>◷ 5 módulos</span><span>● Intermedio</span></div>
+            <div class="course-bottom"><div class="course-progress"><span style="width:10%"></span></div><strong>10%</strong></div>
+            <button class="course-button" data-course="js">Explorar ruta <span>↗</span></button>
+          </article>
+          <article class="course-card course-python">
+            <div class="course-top"><span class="course-badge">RUTA 03</span><span class="course-symbol">Py</span></div>
+            <h3>Python<br>creativo</h3>
+            <p>Resuelve problemas y crea tus propias ideas.</p>
+            <div class="course-meta"><span>◷ 6 módulos</span><span>● Principiante</span></div>
+            <div class="course-bottom"><div class="course-progress"><span style="width:0%"></span></div><strong>0%</strong></div>
+            <button class="course-button" data-course="python">Explorar ruta <span>↗</span></button>
+          </article>
+        </div>
+
+        <div class="bottom-grid">
+          <section class="panel daily-panel">
+            <div class="panel-heading"><div><p class="eyebrow">UN PASO A LA VEZ</p><h2>Reto del día</h2></div><span class="daily-badge">+40 XP</span></div>
+            <div class="daily-content"><div class="daily-icon">&lt;/&gt;</div><div><h3>Etiqueta misteriosa</h3><p>¿Qué etiqueta HTML se usa para crear un enlace?</p><button class="small-button" data-open-challenge="link">Resolver reto <span>→</span></button></div></div>
+          </section>
+          <section class="panel activity-panel">
+            <div class="panel-heading"><div><p class="eyebrow">TU CAMINO</p><h2>Actividad reciente</h2></div><span class="activity-dots">•••</span></div>
+            <div id="activityList" class="activity-list">
+              <div class="activity-item"><span class="activity-check">✓</span><div><strong>Primeros pasos en HTML</strong><small>Reto completado</small></div><b>+40 XP</b></div>
+              <div class="activity-item"><span class="activity-check check-blue">✓</span><div><strong>Explorador de etiquetas</strong><small>Reto completado</small></div><b>+40 XP</b></div>
+              <div class="activity-item"><span class="activity-check check-yellow">✓</span><div><strong>¡Perfil creado!</strong><small>Logro desbloqueado</small></div><b>+40 XP</b></div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="view" id="view-rutas">
+        <div class="page-intro"><p class="eyebrow">APRENDE A TU RITMO</p><h1>Rutas de aprendizaje</h1><p class="subheading">Elige una ruta y convierte tus ideas en proyectos reales.</p></div>
+        <div class="route-list">
+          <article class="route-card route-html"><div class="route-logo">&lt;/&gt;</div><div class="route-info"><span class="course-badge">RUTA 01 · PRINCIPIANTE</span><h2>Fundamentos de la web</h2><p>Aprende HTML y CSS para crear sitios web desde cero.</p><div class="route-tags"><span>HTML</span><span>CSS</span><span>Diseño web</span></div></div><div class="route-side"><strong>4 módulos</strong><small>35% completado</small><button class="course-button" data-course="html">Continuar →</button></div></article>
+          <article class="route-card route-js"><div class="route-logo">JS</div><div class="route-info"><span class="course-badge">RUTA 02 · INTERMEDIO</span><h2>JavaScript en acción</h2><p>Domina eventos, funciones y elementos interactivos.</p><div class="route-tags"><span>JavaScript</span><span>DOM</span><span>Eventos</span></div></div><div class="route-side"><strong>5 módulos</strong><small>10% completado</small><button class="course-button" data-course="js">Explorar →</button></div></article>
+          <article class="route-card route-python"><div class="route-logo">Py</div><div class="route-info"><span class="course-badge">RUTA 03 · PRINCIPIANTE</span><h2>Python creativo</h2><p>Empieza a programar y resuelve desafíos paso a paso.</p><div class="route-tags"><span>Python</span><span>Lógica</span><span>Algoritmos</span></div></div><div class="route-side"><strong>6 módulos</strong><small>Disponible</small><button class="course-button" data-course="python">Explorar →</button></div></article>
+        </div>
+      </section>
+
+      <section class="view" id="view-retos">
+        <div class="page-intro"><p class="eyebrow">PON A PRUEBA TU LÓGICA</p><h1>Retos de programación</h1><p class="subheading">Pequeños desafíos, grandes habilidades. ¡Gana XP al resolverlos!</p></div>
+        <div class="challenge-filter"><button class="filter active" data-filter="all">Todos</button><button class="filter" data-filter="html">HTML</button><button class="filter" data-filter="js">JavaScript</button><button class="filter" data-filter="logic">Lógica</button></div>
+        <div class="challenge-grid" id="challengeGrid"></div>
+      </section>
+
+      <section class="view" id="view-proyectos">
+        <div class="page-intro"><p class="eyebrow">TUS IDEAS, TU ESPACIO</p><h1>Mis proyectos</h1><p class="subheading">Guarda tus ideas y lleva un registro de lo que estás creando.</p></div>
+        <div class="project-form panel">
+          <div class="panel-heading"><div><p class="eyebrow">NUEVA CREACIÓN</p><h2>Agregar un proyecto</h2></div><span class="project-plus">＋</span></div>
+          <form id="projectForm">
+            <label for="projectName">Nombre del proyecto</label><input id="projectName" type="text" maxlength="50" placeholder="Ej. Mi primera página" required>
+            <label for="projectDescription">¿De qué trata?</label><textarea id="projectDescription" rows="3" maxlength="180" placeholder="Describe tu idea en pocas palabras..." required></textarea>
+            <button class="primary-button" type="submit">Guardar proyecto <span>↗</span></button>
+          </form>
+        </div>
+        <div class="project-list" id="projectList"></div>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="challengeModal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Cerrar">×</button>
+      <div class="modal-symbol" id="modalSymbol">&lt;/&gt;</div>
+      <p class="eyebrow">RETO DE PROGRAMACIÓN</p><h2 id="modalTitle">¡Vamos a resolverlo!</h2><p id="modalQuestion" class="modal-question"></p>
+      <div id="modalOptions" class="modal-options"></div>
+      <p id="modalFeedback" class="modal-feedback" aria-live="polite"></p>
+      <button class="primary-button modal-next" id="modalNext" hidden>Continuar <span>→</span></button>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
